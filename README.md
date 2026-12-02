@@ -1,6 +1,7 @@
 ## Team of 2
 
 Name, Banner, Email
+
 Braden Barnes, 904344277, bab0190@auburn.edu
 
 Ian Sheehy, 904318661, ijs0009@auburn.edu
